@@ -3,7 +3,9 @@ Our project is based upon the proposed exercise for upper limbs rehabilitation s
 There are four level and the objective is take all the coins to gain 100 points for each, but if you fall down you lose 20 points.
 Now we want to list some of our decision:
 ### The Assets
+
 ![](https://github.com/RaffaeleMarchisio/PCTO2022/blob/main/Assets%20and%20other%20images/Tilemaps_sprite/Grasland%20Grass%20Tileset%2032x32.png)
-for the assets of our game we choose a grassland assets; We took the pictures and some tileset in the [itch.io](https://itch.io/) site.
+
+For the assets of our game we choose a grassland assets; We took the pictures and some tileset in the [itch.io](https://itch.io/) site.
 ### The Sounds
 We took the effect sound on youtube and Samuele Bruno make the base sound of game.
