@@ -9,3 +9,9 @@ Now we want to list some of our decision:
 For the assets of our game we choose a grassland assets; We took the pictures and some tileset in the [itch.io](https://itch.io/) site.
 ### The Sounds
 We took the effect sound on youtube and Samuele Bruno make the base sound of game.
+
+### The roles
+The roles in the team are:
+Marchisio Raffaele:Developer,Game designer
+Bruno Samuele: sound designer, game designer
+Galliano Filippo:game designer,Developer
