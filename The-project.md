@@ -13,7 +13,8 @@ We took the effect sound on youtube and Samuele Bruno make the base sound of gam
 ### The roles
 The roles in the team are:
 
-
 Marchisio Raffaele:Developer,Game designer
+
 Bruno Samuele: sound designer, game designer
+
 Galliano Filippo:game designer,Developer
